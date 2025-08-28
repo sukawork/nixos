@@ -1,0 +1,40 @@
+# Nix
+result
+result-*
+*.swp
+*.swo
+*~
+
+# Hardware configs (machine-specific)
+hardware.nix
+hardware-configuration.nix
+
+# Secrets
+*.secret
+*.key
+*.pem
+.env
+secrets/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.iml
+
+# Temporary
+tmp/
+temp/
+.tmp/
+.old/
+
+# Backups
+*.backup
+*.bak
+*.old
+
+# Logs
+*.log
